@@ -1,0 +1,22 @@
+Icarus Verilog simulation (rows in practice-data.csv order)
+ROW 0 expected=0 observed=0 PASS
+ROW 1 expected=0 observed=0 PASS
+ROW 2 expected=0 observed=0 PASS
+ROW 3 expected=0 observed=0 PASS
+ROW 4 expected=0 observed=0 PASS
+ROW 5 expected=0 observed=0 PASS
+ROW 6 expected=0 observed=0 PASS
+ROW 7 expected=1 observed=1 PASS
+ROW 8 expected=0 observed=0 PASS
+ROW 9 expected=0 observed=0 PASS
+ROW 10 expected=0 observed=0 PASS
+ROW 11 expected=0 observed=0 PASS
+ROW 12 expected=0 observed=0 PASS
+ROW 13 expected=0 observed=0 PASS
+ROW 14 expected=0 observed=0 PASS
+ROW 15 expected=0 observed=0 PASS
+SIMULATION PASS: 16 rows
+
+CSV input validation
+T02: ('0', '1', '', '1') expected=missing input observed=missing input PASS
+T03: ('0', '1', '2', '1') expected=non-binary input observed=non-binary input PASS

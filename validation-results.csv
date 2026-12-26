@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (HDL, source T08)",1,1,PASS,validation.log
+T02,"Missing input (CSV validator, synthetic)",missing input,missing input,PASS,validation.log
+T03,"Constraint violation (CSV validator, synthetic)",non-binary input,non-binary input,PASS,validation.log
